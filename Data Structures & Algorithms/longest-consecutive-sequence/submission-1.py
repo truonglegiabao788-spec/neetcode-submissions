@@ -5,9 +5,9 @@ class Solution:
         if not nums:
             return 0
         nums = sorted(list(set(nums)))
-        for u in range(len(nums)-1):
-            if nums[u+1] - nums[u] == 1:
-                count +=1
+        for u in range(len(nums) - 1):
+            if nums[u + 1] - nums[u] == 1:
+                count += 1
                 if count > long:
                     long = count
             else:

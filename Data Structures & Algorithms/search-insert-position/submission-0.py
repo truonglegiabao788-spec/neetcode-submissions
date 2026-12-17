@@ -1,8 +1,8 @@
 class Solution:
     def searchInsert(self, nums: List[int], target: int) -> int:
-        lo , hi = 0 , len(nums) - 1
+        lo, hi = 0, len(nums) - 1
         while hi >= lo:
-            mid = lo + (hi-lo)//2
+            mid = lo + (hi - lo) // 2
             if nums[mid] == target:
                 return mid
             elif nums[mid] < target:

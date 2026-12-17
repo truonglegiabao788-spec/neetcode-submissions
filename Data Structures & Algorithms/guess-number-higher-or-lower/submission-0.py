@@ -5,13 +5,14 @@
 #          otherwise return 0
 # def guess(num: int) -> int:
 
+
 class Solution:
     def guessNumber(self, n: int) -> int:
-        left  = 1
+        left = 1
         right = n
 
         while right >= left:
-            mid = left + (right-left)//2
+            mid = left + (right - left) // 2
             result = guess(mid)
             if result == 0:
                 return mid

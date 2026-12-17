@@ -4,7 +4,7 @@ class Solution:
         ar_new.sort()
 
         if len(ar_new) % 2 != 0:
-            return ar_new[len(ar_new)//2]
+            return ar_new[len(ar_new) // 2]
 
-        median_val = ar_new[len(ar_new)//2] + ar_new[len(ar_new)//2 - 1]
-        return median_val/2.0
+        median_val = ar_new[len(ar_new) // 2] + ar_new[len(ar_new) // 2 - 1]
+        return median_val / 2.0

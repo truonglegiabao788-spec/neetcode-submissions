@@ -1,8 +1,8 @@
 class Solution:
     def mySqrt(self, x: int) -> int:
-        l , r = 0 , x
+        l, r = 0, x
         while r >= l:
-            mid = l + (r-l)//2
+            mid = l + (r - l) // 2
 
             if mid * mid == x:
                 return mid

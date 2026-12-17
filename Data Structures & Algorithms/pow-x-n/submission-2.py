@@ -7,12 +7,12 @@ class Solution:
             return x
 
         if n < 0:
-            return 1 / self.myPow(x,abs(n))
+            return 1 / self.myPow(x, abs(n))
 
         if n % 2 == 0:
-            half = self.myPow(x,n//2)
+            half = self.myPow(x, n // 2)
             return half * half
 
         else:
-            half = self.myPow(x,n//2)
+            half = self.myPow(x, n // 2)
             return x * half * half

@@ -1,10 +1,6 @@
 class Solution:
     def isValid(self, s: str) -> bool:
-        pairs = {
-            '(':')',
-            '{':'}',
-            '[':']'
-        }
+        pairs = {"(": ")", "{": "}", "[": "]"}
         stack = []
         for char in s:
             if char in pairs:

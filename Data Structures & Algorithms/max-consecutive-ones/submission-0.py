@@ -4,9 +4,9 @@ class Solution:
             return 0
         count = 1
         long = count
-        for i in range(len(nums)-1):
-            if nums[i] == nums[i+1] == 1:
-                count +=1
+        for i in range(len(nums) - 1):
+            if nums[i] == nums[i + 1] == 1:
+                count += 1
                 if count > long:
                     long = count
             else:
