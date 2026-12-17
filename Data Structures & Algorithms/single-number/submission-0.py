@@ -6,7 +6,6 @@ class Solution:
                 hash_map[num] +=1
             else:
                 hash_map[num] = 1
-        
 
         for k , v in hash_map.items():
             if v == 1:

@@ -8,5 +8,5 @@ class Solution:
 
             r -= 1
             l += 1
-        
-        return True 
+
+        return True

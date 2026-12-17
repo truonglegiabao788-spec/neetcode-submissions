@@ -4,7 +4,7 @@ class Solution:
         for o in operations:
             if o.isdigit() or o[0] == '-':
                 op.append(int(o))
-            
+
             if o == 'C':
                 op.pop()
 
@@ -13,6 +13,5 @@ class Solution:
                 op.append(sum_num)
             if o == 'D':
                 op.append(op[-1]*2)
-            
-        
+
         return sum(op)

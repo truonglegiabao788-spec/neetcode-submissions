@@ -15,7 +15,7 @@ class Solution:
             result = guess(mid)
             if result == 0:
                 return mid
-            
+
             elif result == 1:
                 left = mid + 1
             else:

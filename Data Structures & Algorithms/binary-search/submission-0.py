@@ -6,10 +6,10 @@ class Solution:
 
             if nums[mid] == target:
                 return mid
-            
+
             elif nums[mid] < target:
                 lo = mid + 1
             else:
                 hi = mid - 1
-        
+
         return -1

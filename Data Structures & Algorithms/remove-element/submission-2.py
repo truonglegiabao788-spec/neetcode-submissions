@@ -5,5 +5,5 @@ class Solution:
             if nums[right] != val:
                 nums[slow] = nums[right]
                 slow +=1
-        
-        return slow 
+
+        return slow

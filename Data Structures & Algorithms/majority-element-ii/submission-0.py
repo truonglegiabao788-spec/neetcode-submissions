@@ -8,10 +8,9 @@ class Solution:
                 ans[num] +=1
             else:
                 ans[num] = 1
-        
+
         for k , v in ans.items():
             if v > n/3:
                 res.append(k)
 
-        
-        return res 
+        return res

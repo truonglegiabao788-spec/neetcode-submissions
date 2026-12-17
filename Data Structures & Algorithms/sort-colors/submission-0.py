@@ -7,9 +7,6 @@ class Solution:
                 if nums[j+1] < nums[j]:
                     nums[j],nums[j+1] = nums[j+1],nums[j]
                     swapped = True
-            
 
             if not swapped:
                 break
-
-        return

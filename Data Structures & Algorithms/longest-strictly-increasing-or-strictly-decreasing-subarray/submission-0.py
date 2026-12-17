@@ -7,10 +7,10 @@ class Solution:
                 count +=1
                 if count > long:
                     long = count
-            
+
             else:
                 count = 1
-        
+
         countdec = 1
         longdec = countdec
         for i in range(len(nums)-1):
@@ -18,9 +18,8 @@ class Solution:
                 countdec +=1
                 if countdec > longdec:
                     longdec = countdec
-                
-            
+
             else:
                 countdec = 1
-        
+
         return max(long,longdec)

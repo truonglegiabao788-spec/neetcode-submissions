@@ -6,5 +6,4 @@ class Solution:
                 if i != j and nums[i] == nums[j] and abs(i-j) <= k:
                     return True
 
-        
         return False

@@ -6,6 +6,5 @@ class Solution:
 
             if difference in hash_map:
                 return [hash_map[difference],index]
-            
+
             hash_map[number] = index
-        

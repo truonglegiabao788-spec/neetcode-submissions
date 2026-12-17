@@ -1,6 +1,5 @@
 class Solution:
     def mergeAlternately(self, word1: str, word2: str) -> str:
-        #assume both equal
         if len(word1) == len(word2):
             l = r = 0
             char = ''
@@ -24,5 +23,5 @@ class Solution:
                 l +=1
                 r +=1
             char = char + word1[l:]
-        
-        return char 
+
+        return char

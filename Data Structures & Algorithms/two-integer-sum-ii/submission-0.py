@@ -3,10 +3,7 @@ class Solution:
         ans = {}
         for index, number in enumerate(numbers,start = 1):
             difference = target - number
-            if difference in ans and ans[difference] != index:
+            if difference in ans:
                 return [ans[difference],index]
-            
-            ans[number] = index
-        
 
-            
+            ans[number] = index

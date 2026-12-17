@@ -11,5 +11,5 @@ class Solution:
                     long = count
             else:
                 count = 1
-        
-        return long 
+
+        return long

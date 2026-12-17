@@ -7,4 +7,3 @@ class Solution:
             return acc0
         else:
             return self.climbStairs(n-1,acc0,acc1+acc0)
-

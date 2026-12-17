@@ -6,6 +6,6 @@ class Solution:
             if nums[mid] > nums[high]:
                 low = mid + 1
             elif nums[mid] < nums[high]:
-                high = mid 
-            
+                high = mid
+
         return nums[low]

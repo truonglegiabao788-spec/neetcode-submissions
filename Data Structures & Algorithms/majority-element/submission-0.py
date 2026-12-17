@@ -7,7 +7,7 @@ class Solution:
                 hash_map[k] +=1
             else:
                 hash_map[k] = 1
-        
+
         for key , v in hash_map.items():
             if v > (n/2):
                 return key
