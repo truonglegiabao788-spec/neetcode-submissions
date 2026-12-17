@@ -5,7 +5,6 @@ class Solution:
             difference = target - number
 
             if difference in hash_map:
-                return [hash_map[difference],index]
-            
+                return [hash_map[difference], index]
+
             hash_map[number] = index
-        

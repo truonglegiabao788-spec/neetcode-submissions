@@ -3,8 +3,7 @@ class Solution:
         m = len(nums)
         for i in range(m):
             for j in range(m):
-                if i != j and nums[i] == nums[j] and abs(i-j) <= k:
+                if i != j and nums[i] == nums[j] and abs(i - j) <= k:
                     return True
 
-        
         return False

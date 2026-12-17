@@ -1,72 +1,57 @@
-# NeetCode Solutions — @truonglegiabao788-spec
+# NeetCode Solutions
 
-> Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
+My Python solutions to [NeetCode](https://neetcode.io) problems, synced automatically.
 
----
+## Data Structures & Algorithms (43)
 
-## What is this?
+- [Baseball Game](<Data Structures & Algorithms/baseball-game/submission-1.py>)
+- [Binary Search](<Data Structures & Algorithms/binary-search/submission-0.py>)
+- [Climbing Stairs](<Data Structures & Algorithms/climbing-stairs/submission-1.py>)
+- [Concatenation Of Array](<Data Structures & Algorithms/concatenation-of-array/submission-0.py>)
+- [Contains Duplicate II](<Data Structures & Algorithms/contains-duplicate-ii/submission-0.py>)
+- [Duplicate Integer](<Data Structures & Algorithms/duplicate-integer/submission-0.py>)
+- [Find Duplicate Integer](<Data Structures & Algorithms/find-duplicate-integer/submission-1.py>)
+- [Find Minimum In Rotated Sorted Array](<Data Structures & Algorithms/find-minimum-in-rotated-sorted-array/submission-0.py>)
+- [Find Target In Rotated Sorted Array](<Data Structures & Algorithms/find-target-in-rotated-sorted-array/submission-1.py>)
+- [First Missing Positive](<Data Structures & Algorithms/first-missing-positive/submission-0.py>)
+- [Guess Number Higher Or Lower](<Data Structures & Algorithms/guess-number-higher-or-lower/submission-0.py>)
+- [Is Anagram](<Data Structures & Algorithms/is-anagram/submission-0.py>)
+- [Is Palindrome](<Data Structures & Algorithms/is-palindrome/submission-0.py>)
+- [Kth Largest Element In An Array](<Data Structures & Algorithms/kth-largest-element-in-an-array/submission-1.py>)
+- [Length Of Last Word](<Data Structures & Algorithms/length-of-last-word/submission-0.py>)
+- [Longest Consecutive Sequence](<Data Structures & Algorithms/longest-consecutive-sequence/submission-1.py>)
+- [Longest Strictly Increasing Or Strictly Decreasing Subarray](<Data Structures & Algorithms/longest-strictly-increasing-or-strictly-decreasing-subarray/submission-0.py>)
+- [Majority Element II](<Data Structures & Algorithms/majority-element-ii/submission-0.py>)
+- [Majority Element](<Data Structures & Algorithms/majority-element/submission-0.py>)
+- [Max Consecutive Ones](<Data Structures & Algorithms/max-consecutive-ones/submission-0.py>)
+- [Median Of Two Sorted Arrays](<Data Structures & Algorithms/median-of-two-sorted-arrays/submission-1.py>)
+- [Merge Sorted Array](<Data Structures & Algorithms/merge-sorted-array/submission-0.py>)
+- [Merge Strings Alternately](<Data Structures & Algorithms/merge-strings-alternately/submission-1.py>)
+- [Missing Number](<Data Structures & Algorithms/missing-number/submission-0.py>)
+- [Monotonic Array](<Data Structures & Algorithms/monotonic-array/submission-0.py>)
+- [Number Of One Bits](<Data Structures & Algorithms/number-of-one-bits/submission-0.py>)
+- [Plus One](<Data Structures & Algorithms/plus-one/submission-0.py>)
+- [Pow(x, n)](<Data Structures & Algorithms/pow-x-n/submission-2.py>)
+- [Remove Duplicates From Sorted Array](<Data Structures & Algorithms/remove-duplicates-from-sorted-array/submission-0.py>)
+- [Remove Element](<Data Structures & Algorithms/remove-element/submission-2.py>)
+- [Reverse Integer](<Data Structures & Algorithms/reverse-integer/submission-0.py>)
+- [Reverse String](<Data Structures & Algorithms/reverse-string/submission-2.py>)
+- [Search Insert Position](<Data Structures & Algorithms/search-insert-position/submission-0.py>)
+- [Single Number](<Data Structures & Algorithms/single-number/submission-0.py>)
+- [Sort An Array](<Data Structures & Algorithms/sort-an-array/submission-1.py>)
+- [Sort Array By Increasing Frequency](<Data Structures & Algorithms/sort-array-by-increasing-frequency/submission-0.py>)
+- [Sort Characters By Frequency](<Data Structures & Algorithms/sort-characters-by-frequency/submission-0.py>)
+- [Sort Colors](<Data Structures & Algorithms/sort-colors/submission-0.py>)
+- [Sqrtx](<Data Structures & Algorithms/sqrtx/submission-1.py>)
+- [Top K Elements In List](<Data Structures & Algorithms/top-k-elements-in-list/submission-2.py>)
+- [Two Integer Sum II](<Data Structures & Algorithms/two-integer-sum-ii/submission-0.py>)
+- [Two Integer Sum](<Data Structures & Algorithms/two-integer-sum/submission-0.py>)
+- [Validate Parentheses](<Data Structures & Algorithms/validate-parentheses/submission-2.py>)
 
-[NeetCode.io](https://neetcode.io) is a coding interview preparation platform featuring curated problems, video solutions, and an in-browser code editor. This repository is automatically populated with your accepted (or all) solutions using the **GitHub Sync** feature.
+## Python For Beginners (5)
 
----
-
-## How GitHub Sync works
-
-1. **Connect your GitHub account** on [neetcode.io/profile/github](https://neetcode.io/profile/github).
-2. **Auto-commit** — every time you submit a solution on NeetCode, it is pushed here automatically (configurable by status).
-3. **Bulk Sync** — push all your past solutions at once from the GitHub settings page.
-4. **Manual sync** — from the submission history panel on any problem page, sync or remove individual submissions.
-
----
-
-## Repository structure
-
-Solutions are organized by topic folder, then problem ID. Each submission is stored as a separate file:
-
-```
-<topic-folder>/
-  <problem-id>/
-    submission-0.<ext>   ← first submission
-    submission-1.<ext>   ← second submission
-    ...
-```
-
-**Example:**
-```
-Data Structures & Algorithms/two-integer-sum/submission-0.py
-Data Structures & Algorithms/binary-search/submission-0.ts
-Python For Beginners/python-hello-world/submission-0.py
-```
-
----
-
-## Supported languages
-
-| Language | Extension |
-|---|---|
-| Python | `.py` |
-| JavaScript | `.js` |
-| TypeScript | `.ts` |
-| Java | `.java` |
-| C++ | `.cpp` |
-| C# | `.cs` |
-| Go | `.go` |
-| Rust | `.rs` |
-| Kotlin | `.kt` |
-| Swift | `.swift` |
-| SQL | `.sql` |
-
----
-
-## Settings
-
-Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io/profile/github):
-
-- **Auto-commit toggle** — enable or disable automatic commits on submission
-- **Status filter** — sync all submissions or accepted only
-- **Rename repository** — rename this repo or start fresh with a new one
-- **Bulk Sync** — push all past solutions at once (rate-limited)
-
----
-
-*Generated by [NeetCode GitHub Integration](https://neetcode.io)*
+- [Python Code Errors](<Python For Beginners/python-code-errors/submission-0.py>)
+- [Python Execution Order](<Python For Beginners/python-execution-order/submission-0.py>)
+- [Python Hello World](<Python For Beginners/python-hello-world/submission-0.py>)
+- [Python Printing Text](<Python For Beginners/python-printing-text/submission-0.py>)
+- [Python What Is Python](<Python For Beginners/python-what-is-python/submission-1.py>)

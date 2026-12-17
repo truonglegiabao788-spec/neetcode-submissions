@@ -7,6 +7,6 @@ class Solution:
         while count < k:
             res.append(nums[-1])
             nums.pop()
-            count +=1
+            count += 1
 
         return min(res)
