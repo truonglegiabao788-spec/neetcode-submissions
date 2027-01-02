@@ -1,0 +1,14 @@
+class Solution:
+    def mySqrt(self, x: int) -> int:
+        l , r = 1 ,x
+        while r >= l:
+            m = l + (r-l)//2
+            if m * m == x:
+                return m
+            
+            elif m * m < x:
+                l = m + 1
+            else:
+                r = m - 1
+        
+        return r 
